@@ -2,29 +2,56 @@
 
 ## About Me ⚡
 
-**`Digital Craftsman (Web Developer | Graphics Designer | Backend Developer | Data Scientist and Analyst)`**  
+**`Agricultural & Bioresources Engineer | Precision Agriculture | Machine Learning | Farm Robotics | GIS`**
 
-I am **Samuel Sunday Iyanu**, a passionate **Data Scientist and Django Developer**.  
-Currently in my final year at **Federal University of Technology, Minna, Niger State**, pursuing a **Bachelor of Engineering**.  
+I am **Samuel Sunday Iyanu**, an **Agricultural and Bioresources Engineer** working at the intersection of farming and technology.
+I graduated from the **Federal University of Technology, Minna, Niger State**, with a **B.Tech in Agricultural and Bioresources Engineering**.
 
-I have experience working with **Python, Django, and JavaScript**.  
-I work with frameworks like **Jupyter Lab, Django, DJ-RestFrameWork** to build data-driven, scalable and efficient backend solutions.
+My work focuses on using data, automation, and intelligent systems to make agriculture more productive, efficient, and sustainable, especially for the challenges facing farms in Africa. I work with **Python** and data tools to build models and analysis pipelines, and with **Arduino and embedded systems** to build hardware for field and farm tasks.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=F7F7F7&width=600&lines=Hi%2C+I'm+Samuel+Sunday+Iyanu;I'm+a+Backend+Developer;I'm+a+Web+Developer;I'm+a+Graphics+Designer;I+Love+Learning+New+Tech)](https://git.io/typing-svg)
-
----
-
-## 🌱 What I'm Currently Doing  
-
-- 🚀 Learning **Advanced Django Concept, Machine Learning, Artificial Intelligence, Deep Learning and Cloud Deployment**  
-- 🔎 Exploring **Backend Engineering, Data Science and Analytics, Software Development**  
-- 🎯 Open to **Internships & Job Opportunities**  
-- 👨‍💻 Looking to **collaborate on open-source projects and hackathons**  
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=F7F7F7&width=600&lines=Hi%2C+I'm+Samuel+Sunday+Iyanu;I'm+an+Agricultural+Engineer;I+build+Precision+Agriculture+Solutions;I+work+on+Farm+Robotics+%26+AI;I+map+farms+with+GIS)](https://git.io/typing-svg)
 
 ---
 
-## 🛠️ Languages & Tools  
-<p align="center"> <img alt="Python" src="https://img.shields.io/badge/python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white"/> <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/> <img alt="JavaScript" src="https://img.shields.io/badge/javascript-%23323330.svg?&style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" /> <img alt="HTML5" src="https://img.shields.io/badge/html5-%23E34F26.svg?&style=for-the-badge&logo=html5&logoColor=white" /> <img alt="CSS3" src="https://img.shields.io/badge/css3-%231572B6.svg?&style=for-the-badge&logo=css3&logoColor=white" /> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/> <img alt="Scikit-Learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/> <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white"/> <img alt="Seaborn" src="https://img.shields.io/badge/Seaborn-4B0082?style=for-the-badge&logoColor=white"/> <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-%2314354C.svg?style=for-the-badge&logo=GitHub&logoColor=white"/> <img alt="Docker" src="https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/> <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/> <img alt="Termux" src="https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=termux&logoColor=white"/> <img alt="Adobe Creative Suite" src="https://img.shields.io/badge/Adobe%20Creative%20Suite-FF0000?style=for-the-badge&logo=adobe&logoColor=white"/> </p>
+## 🌾 Areas of Focus
+
+- 🌱 **Precision Agriculture:** Data-driven approaches to crop and soil management
+- 🤖 **Farm Robotics:** Automation and embedded systems for field and farm tasks
+- 🧠 **Machine Learning & AI:** Models for data analysis and decision support
+- 🗺️ **GIS:** Spatial analysis for mapping, monitoring, and land-use planning
+
+---
+
+## 🌱 What I'm Currently Doing
+
+- 🚀 Building a portfolio in **Data Science, Machine Learning, and Precision Agriculture**
+- 🔎 Learning **Deep Learning, Robotics (ROS 2), and Cloud Deployment**
+- 🎓 Preparing for **graduate study in Precision Agriculture, AI/ML, and Robotics**
+- 🎯 Open to **research, internships, and job opportunities** in agri-tech and data
+- 👨‍💻 Looking to **collaborate on open-source projects and agricultural innovation**
+
+---
+
+## 🛠️ Languages & Tools
+
+<p align="center">
+<img alt="Python" src="https://img.shields.io/badge/python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white"/>
+<img alt="Arduino" src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white"/>
+<img alt="ROS 2" src="https://img.shields.io/badge/ROS%202-22314E?style=for-the-badge&logo=ros&logoColor=white"/>
+<img alt="QGIS" src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white"/>
+<img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img alt="Scikit-Learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
+<img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white"/>
+<img alt="Seaborn" src="https://img.shields.io/badge/Seaborn-4B0082?style=for-the-badge&logoColor=white"/>
+<img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img alt="Google Sheets" src="https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white"/>
+<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img alt="GitHub" src="https://img.shields.io/badge/GitHub-%2314354C.svg?style=for-the-badge&logo=GitHub&logoColor=white"/>
+<img alt="Docker" src="https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+</p>
 
 ---
 
@@ -32,13 +59,13 @@ I work with frameworks like **Jupyter Lab, Django, DJ-RestFrameWork** to build d
 
 ---
 
-## 📬 Connect with Me  
+## 📬 Connect with Me
 
-- 📧 **Email:** [samuelsundayiyanu@gmail.com](mailto:samuelsundayiyanu@gmail.com)  
-- 💼 **LinkedIn:** [Samuel Sunday Iyanu](https://www.linkedin.com/in/samuel-sunday-iyanuoluwa)  
-- 🐦 **Twitter:** [Connect With Me on X](https://x.com/Tech_Bro_Isonu?s=09)  
-- 🏠 **Portfolio:** [See My Portfolio](https://samuelsunday.netlify.app/)  
+- 📧 **Email:** [samuelsundayiyanu@gmail.com](mailto:samuelsundayiyanu@gmail.com)
+- 💼 **LinkedIn:** [Samuel Sunday Iyanu](https://www.linkedin.com/in/samuel-sunday-iyanuoluwa)
+- 🐦 **Twitter:** [Connect With Me on X](https://x.com/Tech_Bro_Isonu?s=09)
+- 🏠 **Portfolio:** [See My Portfolio](https://samuelsunday.netlify.app/)
 
 ---
 
-### ⚡ *"...code ideas into reality !"* 🚀
+### ⚡ *"Turning farm problems into code, data, and machines."* 🚀
