@@ -1,38 +1,38 @@
-# Hey there 👋, I'm [Samuel Sunday Iyanu](https://www.linkedin.com/in/samuel-sunday-iyanuoluwa)
+# Hey there , I'm [Samuel Sunday Iyanu](https://www.linkedin.com/in/samuel-sunday-iyanuoluwa)
 
-## About Me ⚡
+## About Me 
 
 **`Agricultural & Bioresources Engineer | Precision Agriculture | Machine Learning | Farm Robotics | GIS`**
 
 I am **Samuel Sunday Iyanu**, an **Agricultural and Bioresources Engineer** working at the intersection of farming and technology.
 I graduated from the **Federal University of Technology, Minna, Niger State**, with a **B.Tech in Agricultural and Bioresources Engineering**.
 
-My work focuses on using data, automation, and intelligent systems to make agriculture more productive, efficient, and sustainable, especially for the challenges facing farms in Africa. I work with **Python** and data tools to build models and analysis pipelines, and with **Arduino and embedded systems** to build hardware for field and farm tasks.
+My work focuses on using data, automation, and intelligent systems to make agriculture more productive, efficient, and sustainable, especially to address the challenges farms in Africa face. I work with **Python** and data tools to build models and analysis pipelines, and with **Arduino and embedded systems** to build hardware for field and farm tasks.
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=F7F7F7&width=600&lines=Hi%2C+I'm+Samuel+Sunday+Iyanu;I'm+an+Agricultural+Engineer;I+build+Precision+Agriculture+Solutions;I+work+on+Farm+Robotics+%26+AI;I+map+farms+with+GIS)](https://git.io/typing-svg)
 
 ---
 
-## 🌾 Areas of Focus
+##  Areas of Focus
 
-- 🌱 **Precision Agriculture:** Data-driven approaches to crop and soil management
-- 🤖 **Farm Robotics:** Automation and embedded systems for field and farm tasks
-- 🧠 **Machine Learning & AI:** Models for data analysis and decision support
-- 🗺️ **GIS:** Spatial analysis for mapping, monitoring, and land-use planning
-
----
-
-## 🌱 What I'm Currently Doing
-
-- 🚀 Building a portfolio in **Data Science, Machine Learning, and Precision Agriculture**
-- 🔎 Learning **Deep Learning, Robotics (ROS 2), and Cloud Deployment**
-- 🎓 Preparing for **graduate study in Precision Agriculture, AI/ML, and Robotics**
-- 🎯 Open to **research, internships, and job opportunities** in agri-tech and data
-- 👨‍💻 Looking to **collaborate on open-source projects and agricultural innovation**
+-  **Precision Agriculture:** Data-driven approaches to crop and soil management
+-  **Farm Robotics:** Automation and embedded systems for field and farm tasks
+-  **Machine Learning & AI:** Models for data analysis and decision support
+-  **GIS:** Spatial analysis for mapping, monitoring, and land-use planning
 
 ---
 
-## 🛠️ Languages & Tools
+##  What I'm Currently Doing
+
+-  Building a portfolio in **Data Science, Machine Learning, and Precision Agriculture**
+-  Learning **Deep Learning, Robotics (ROS 2), and Cloud Deployment**
+-  Preparing for **graduate study in Precision Agriculture, AI/ML, and Robotics**
+-  Open to **research, internships, and job opportunities** in agri-tech and data
+-  Looking to **collaborate on open-source projects and agricultural innovation**
+
+---
+
+##  Languages & Tools
 
 <p align="center">
 <img alt="Python" src="https://img.shields.io/badge/python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white"/>
@@ -59,13 +59,13 @@ My work focuses on using data, automation, and intelligent systems to make agric
 
 ---
 
-## 📬 Connect with Me
+##  Connect with Me
 
-- 📧 **Email:** [samuelsundayiyanu@gmail.com](mailto:samuelsundayiyanu@gmail.com)
-- 💼 **LinkedIn:** [Samuel Sunday Iyanu](https://www.linkedin.com/in/samuel-sunday-iyanuoluwa)
-- 🐦 **Twitter:** [Connect With Me on X](https://x.com/Tech_Bro_Isonu?s=09)
-- 🏠 **Portfolio:** [See My Portfolio](https://samuelsunday.netlify.app/)
+-  **Email:** [samuelsundayiyanu@gmail.com](mailto:samuelsundayiyanu@gmail.com)
+-  **LinkedIn:** [Samuel Sunday Iyanu](https://www.linkedin.com/in/sunday-iyanu-samuel)
+-  **Twitter:** [Connect With Me on X](https://x.com/Tech_Bro_Isonu?s=09)
+
 
 ---
 
-### ⚡ *"Turning farm problems into code, data, and machines."* 🚀
+###  *"Turning farm problems into code, data, and machines."* 🚀
